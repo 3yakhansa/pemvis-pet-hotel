@@ -1,0 +1,13 @@
+C:\Users\triya.3YA\source\repos\pa-pemvis\pa-pemvis\pa-pemvis\obj\Debug\net10.0-windows\pa-pemvis.vbproj.AssemblyReference.cache
+C:\Users\triya.3YA\source\repos\pa-pemvis\pa-pemvis\pa-pemvis\obj\Debug\net10.0-windows\pa_pemvis.FormAdmin.resources
+C:\Users\triya.3YA\source\repos\pa-pemvis\pa-pemvis\pa-pemvis\obj\Debug\net10.0-windows\pa_pemvis.FormStaff.resources
+C:\Users\triya.3YA\source\repos\pa-pemvis\pa-pemvis\pa-pemvis\obj\Debug\net10.0-windows\pa_pemvis.uc_Booking.resources
+C:\Users\triya.3YA\source\repos\pa-pemvis\pa-pemvis\pa-pemvis\obj\Debug\net10.0-windows\pa_pemvis.uc_Dashboard.resources
+C:\Users\triya.3YA\source\repos\pa-pemvis\pa-pemvis\pa-pemvis\obj\Debug\net10.0-windows\pa_pemvis.uc_PerawatanStaff.resources
+C:\Users\triya.3YA\source\repos\pa-pemvis\pa-pemvis\pa-pemvis\obj\Debug\net10.0-windows\pa-pemvis.vbproj.GenerateResource.cache
+C:\Users\triya.3YA\source\repos\pa-pemvis\pa-pemvis\pa-pemvis\obj\Debug\net10.0-windows\pa-pemvis.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\triya.3YA\source\repos\pa-pemvis\pa-pemvis\pa-pemvis\obj\Debug\net10.0-windows\pa-pemvis.AssemblyInfoInputs.cache
+C:\Users\triya.3YA\source\repos\pa-pemvis\pa-pemvis\pa-pemvis\obj\Debug\net10.0-windows\pa-pemvis.AssemblyInfo.vb
+C:\Users\triya.3YA\source\repos\pa-pemvis\pa-pemvis\pa-pemvis\obj\Debug\net10.0-windows\pa-pemvis.vbproj.CoreCompileInputs.cache
+C:\Users\triya.3YA\source\repos\pa-pemvis\pa-pemvis\pa-pemvis\obj\Debug\net10.0-windows\pa-pemvis.sourcelink.json
+C:\Users\triya.3YA\source\repos\pa-pemvis\pa-pemvis\pa-pemvis\obj\Debug\net10.0-windows\pa_pemvis.uc_pembayaranStaff.resources
